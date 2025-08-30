@@ -1,0 +1,15 @@
+┌─────────────────────┐      ┌─────────────────────┐      ┌─────────────────────┐
+│                     │      │                     │      │                     │
+│  User visits URL    │──────►  MagicFrame loads   │──────►  Target site loads  │
+│  with parameters    │      │  iframe with URL    │      │  in iframe          │
+│                     │      │  parameters         │      │                     │
+└─────────────────────┘      └─────────────────────┘      └──────────┬──────────┘
+                                                                     │
+                                                                     │
+                             ┌─────────────────────┐                 │
+                             │                     │                 │
+                             │  Page title updated ◄─────────────────┘
+                             │  to match iframe    │
+                             │  content            │
+                             └─────────────────────┘
+
